@@ -138,8 +138,8 @@
     });
   });
 
-  // Hitung mundur menuju 26 Januari 2027 15:00 WIB (UTC+7)
-  const targetDate = new Date('2027-01-26T15:00:00+07:00').getTime();
+  // Hitung mundur menuju 26 Januari 2027 12:00 WIB (UTC+7)
+  const targetDate = new Date('2027-01-26T12:00:00+07:00').getTime();
   const cdDays = document.getElementById('cdDays');
   const cdHours = document.getElementById('cdHours');
   const cdMinutes = document.getElementById('cdMinutes');
