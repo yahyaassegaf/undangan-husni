@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Undangan Pernikahan — Husni &amp; Aisyah</title>
+  <link rel="icon" href="data:," />
+  <link rel="preload" as="audio" href="assets/music.mp3" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css?v=11" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Subtle Islamic Geometric Background Pattern -->
+  <div class="bg-pattern" aria-hidden="true"></div>
+
+  <!-- Ambient Floating Gold Particles -->
+  <div class="particles-layer" id="particlesLayer" aria-hidden="true"></div>
+  <!-- Delicate Botanical Corner Florals (Desktop / Tablet) -->
+  <svg class="corner-floral corner-floral-tl" viewBox="0 0 260 260" fill="none" aria-hidden="true">
+    <!-- Olive & eucalyptus stems -->
+    <path d="M12 220 C40 160, 75 110, 145 55" stroke="#8C9B84" stroke-width="1.6" stroke-linecap="round" />
+    <path d="M35 170 C85 155, 130 125, 185 80" stroke="#A68452" stroke-width="1.2" stroke-linecap="round" opacity="0.75" />
+    <path d="M18 125 C55 90, 95 55, 135 16" stroke="#1F3A30" stroke-width="1.3" stroke-linecap="round" opacity="0.5" />
+    <!-- Leaves -->
+    <ellipse cx="48" cy="148" rx="18" ry="8" transform="rotate(-35 48 148)" fill="#DCE3D6" stroke="#6B7F65" stroke-width="1" />
+    <ellipse cx="78" cy="118" rx="20" ry="8.5" transform="rotate(-25 78 118)" fill="#E6ECE0" stroke="#6B7F65" stroke-width="1" />
+    <ellipse cx="112" cy="86" rx="17" ry="7.5" transform="rotate(-40 112 86)" fill="#D2DCCB" stroke="#6B7F65" stroke-width="1" />
+    <ellipse cx="95" cy="145" rx="16" ry="7" transform="rotate(15 95 145)" fill="#E6ECE0" stroke="#8C9B84" stroke-width="1" />
+    <ellipse cx="136" cy="116" rx="15" ry="6.5" transform="rotate(8 136 116)" fill="#DCE3D6" stroke="#8C9B84" stroke-width="1" />
+    <ellipse cx="52" cy="86" rx="16" ry="7" transform="rotate(-55 52 86)" fill="#E6ECE0" stroke="#6B7F65" stroke-width="1" />
+    <ellipse cx="86" cy="52" rx="15" ry="6.5" transform="rotate(-48 86 52)" fill="#D2DCCB" stroke="#6B7F65" stroke-width="1" />
+    <!-- Main Ivory Rose -->
+    <g transform="translate(62 62)">
+      <circle cx="0" cy="0" r="24" fill="#FFFDF9" stroke="#C5A87D" stroke-width="1" />
+      <path d="M-16,-6 C-12,-20 12,-20 16,-6 C20,8 8,20 -4,18 C-16,16 -20,4 -16,-6 Z" fill="#F7F1E5" stroke="#B69462" stroke-width="0.9" />
+      <path d="M-10,-3 C-7,-12 8,-12 10,-3 C12,6 4,12 -3,11 C-10,10 -12,3 -10,-3 Z" fill="#EFE4D1" stroke="#A68452" stroke-width="0.9" />
+      <circle cx="0" cy="0" r="4.5" fill="#C9A875" />
+    </g>
+    <!-- Secondary Blossom -->
+    <g transform="translate(122 44)">
+      <circle cx="0" cy="0" r="14" fill="#FFFDF9" stroke="#C5A87D" stroke-width="0.9" />
+      <circle cx="0" cy="0" r="8" fill="#F2E8D7" stroke="#A68452" stroke-width="0.8" />
+      <circle cx="0" cy="0" r="3" fill="#A68452" />
+    </g>
+    <!-- Gold buds -->
+    <circle cx="152" cy="52" r="3.5" fill="#A68452" opacity="0.8" />
+    <circle cx="188" cy="78" r="3" fill="#A68452" opacity="0.7" />
+    <circle cx="137" cy="15" r="2.8" fill="#A68452" opacity="0.7" />
+  </svg>
+
+  <svg class="corner-floral corner-floral-br" viewBox="0 0 260 260" fill="none" aria-hidden="true">
+    <path d="M12 220 C40 160, 75 110, 145 55" stroke="#8C9B84" stroke-width="1.6" stroke-linecap="round" />
+    <path d="M35 170 C85 155, 130 125, 185 80" stroke="#A68452" stroke-width="1.2" stroke-linecap="round" opacity="0.75" />
+    <path d="M18 125 C55 90, 95 55, 135 16" stroke="#1F3A30" stroke-width="1.3" stroke-linecap="round" opacity="0.5" />
+    <ellipse cx="48" cy="148" rx="18" ry="8" transform="rotate(-35 48 148)" fill="#DCE3D6" stroke="#6B7F65" stroke-width="1" />
+    <ellipse cx="78" cy="118" rx="20" ry="8.5" transform="rotate(-25 78 118)" fill="#E6ECE0" stroke="#6B7F65" stroke-width="1" />
+    <ellipse cx="112" cy="86" rx="17" ry="7.5" transform="rotate(-40 112 86)" fill="#D2DCCB" stroke="#6B7F65" stroke-width="1" />
+    <ellipse cx="95" cy="145" rx="16" ry="7" transform="rotate(15 95 145)" fill="#E6ECE0" stroke="#8C9B84" stroke-width="1" />
+    <ellipse cx="136" cy="116" rx="15" ry="6.5" transform="rotate(8 136 116)" fill="#DCE3D6" stroke="#8C9B84" stroke-width="1" />
+    <ellipse cx="52" cy="86" rx="16" ry="7" transform="rotate(-55 52 86)" fill="#E6ECE0" stroke="#6B7F65" stroke-width="1" />
+    <ellipse cx="86" cy="52" rx="15" ry="6.5" transform="rotate(-48 86 52)" fill="#D2DCCB" stroke="#6B7F65" stroke-width="1" />
+    <g transform="translate(62 62)">
+      <circle cx="0" cy="0" r="24" fill="#FFFDF9" stroke="#C5A87D" stroke-width="1" />
+      <path d="M-16,-6 C-12,-20 12,-20 16,-6 C20,8 8,20 -4,18 C-16,16 -20,4 -16,-6 Z" fill="#F7F1E5" stroke="#B69462" stroke-width="0.9" />
+      <path d="M-10,-3 C-7,-12 8,-12 10,-3 C12,6 4,12 -3,11 C-10,10 -12,3 -10,-3 Z" fill="#EFE4D1" stroke="#A68452" stroke-width="0.9" />
+      <circle cx="0" cy="0" r="4.5" fill="#C9A875" />
+    </g>
+    <g transform="translate(122 44)">
+      <circle cx="0" cy="0" r="14" fill="#FFFDF9" stroke="#C5A87D" stroke-width="0.9" />
+      <circle cx="0" cy="0" r="8" fill="#F2E8D7" stroke="#A68452" stroke-width="0.8" />
+      <circle cx="0" cy="0" r="3" fill="#A68452" />
+    </g>
+    <circle cx="152" cy="52" r="3.5" fill="#A68452" opacity="0.8" />
+    <circle cx="188" cy="78" r="3" fill="#A68452" opacity="0.7" />
+    <circle cx="137" cy="15" r="2.8" fill="#A68452" opacity="0.7" />
+  </svg>
+
+  <!-- Floating Audio Button -->
+  <button
+    type="button"
+    class="music-btn"
+    id="musicToggle"
+    aria-label="Putar atau jeda musik latar"
+    title="Musik Latar"
+  >
+    <svg class="icon-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9 18V5l12-2v13" />
+      <circle cx="6" cy="18" r="3" />
+      <circle cx="18" cy="16" r="3" />
+    </svg>
+    <span class="music-eq" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </span>
+    <span class="music-label" id="musicLabel">Musik</span>
+  </button>
+
+  <!-- Floating Glass Navigation Dock -->
+  <nav class="floating-nav" id="floatingNav" aria-label="Navigasi Undangan">
+    <a href="#sampul" class="nav-link is-active" data-section="sampul">Sampul</a>
+    <a href="#mempelai" class="nav-link" data-section="mempelai">Mempelai</a>
+    <a href="#acara" class="nav-link" data-section="acara">Acara</a>
+    <a href="#ucapan" class="nav-link" data-section="ucapan">Ucapan</a>
+    <a href="#penutup" class="nav-link" data-section="penutup">Hadiah</a>
+  </nav>
+
+  <main class="page-flow" id="pageFlow">
+    <!-- SECTION 1: COVER / SAMPUL -->
+    <section class="section section-cover" id="sampul">
+      <div class="arch-frame reveal">
+        <!-- Hanging Islamic Lantern & Floral Wreath Accent -->
+        <svg class="arch-floral-left" viewBox="0 0 110 150" fill="none" aria-hidden="true">
+          <path d="M18 140 C26 95, 42 58, 76 22" stroke="#7A8E73" stroke-width="1.4" stroke-linecap="round" />
+          <ellipse cx="32" cy="105" rx="14" ry="6" transform="rotate(-48 32 105)" fill="#E2E9DC" stroke="#6B7F65" stroke-width="0.9" />
+          <ellipse cx="48" cy="72" rx="15" ry="6.5" transform="rotate(-38 48 72)" fill="#D6E0CF" stroke="#6B7F65" stroke-width="0.9" />
+          <ellipse cx="64" cy="44" rx="13" ry="5.5" transform="rotate(-45 64 44)" fill="#E2E9DC" stroke="#6B7F65" stroke-width="0.9" />
+          <g transform="translate(36 82)">
+            <circle cx="0" cy="0" r="14" fill="#FFFDF9" stroke="#C5A87D" stroke-width="0.9" />
+            <circle cx="0" cy="0" r="8" fill="#F3E9D8" stroke="#A68452" stroke-width="0.8" />
+            <circle cx="0" cy="0" r="3" fill="#A68452" />
+          </g>
+          <circle cx="77" cy="21" r="3" fill="#A68452" />
+        </svg>
+
+        <svg class="arch-floral-right" viewBox="0 0 110 150" fill="none" aria-hidden="true">
+          <path d="M18 140 C26 95, 42 58, 76 22" stroke="#7A8E73" stroke-width="1.4" stroke-linecap="round" />
+          <ellipse cx="32" cy="105" rx="14" ry="6" transform="rotate(-48 32 105)" fill="#E2E9DC" stroke="#6B7F65" stroke-width="0.9" />
+          <ellipse cx="48" cy="72" rx="15" ry="6.5" transform="rotate(-38 48 72)" fill="#D6E0CF" stroke="#6B7F65" stroke-width="0.9" />
+          <ellipse cx="64" cy="44" rx="13" ry="5.5" transform="rotate(-45 64 44)" fill="#E2E9DC" stroke="#6B7F65" stroke-width="0.9" />
+          <g transform="translate(36 82)">
+            <circle cx="0" cy="0" r="14" fill="#FFFDF9" stroke="#C5A87D" stroke-width="0.9" />
+            <circle cx="0" cy="0" r="8" fill="#F3E9D8" stroke="#A68452" stroke-width="0.8" />
+            <circle cx="0" cy="0" r="3" fill="#A68452" />
+          </g>
+          <circle cx="77" cy="21" r="3" fill="#A68452" />
+        </svg>
+
+        <!-- Islamic Geometric Star Ornament -->
+        <svg class="ornament-top" viewBox="0 0 120 32" fill="none" aria-hidden="true">
+          <line x1="0" y1="16" x2="42" y2="16" stroke="currentColor" stroke-width="0.9" opacity="0.55" />
+          <polygon points="60,4 64,12 72,16 64,20 60,28 56,20 48,16 56,12" stroke="currentColor" stroke-width="1.1" fill="none" />
+          <circle cx="60" cy="16" r="2.2" fill="currentColor" />
+          <line x1="78" y1="16" x2="120" y2="16" stroke="currentColor" stroke-width="0.9" opacity="0.55" />
+        </svg>
+
+        <p class="bismillah-ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+        <p class="eyebrow">Walimatul 'Urs</p>
+
+        <div class="cover-monogram">
+          <img src="assets/monogram.png" alt="Monogram Husni &amp; Aisyah" draggable="false" />
+        </div>
+
+        <h1 class="couple-heading">
+          Husni <span class="amp">&amp;</span> Aisyah
+        </h1>
+        <p class="couple-ar" dir="rtl">حسني &amp; عائشة</p>
+
+        <div class="date-pill">
+          <span>26 Januari 2027</span>
+          <span class="dot">•</span>
+          <span>18 Sya'ban 1448 H</span>
+        </div>
+
+        <div class="guest-pill">
+          <span class="guest-label">Kepada Yth.</span>
+          <strong class="guest-name" id="guestName">Tamu Undangan</strong>
+        </div>
+
+        <a href="#mempelai" class="btn-primary" id="openInviteBtn">
+          <span>Buka Undangan</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 5v14M5 12l7 7 7-7" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- SECTION 2: AYAT & MEMPELAI (TANPA FOTO) -->
+    <section class="section section-couple" id="mempelai">
+      <div class="container">
+        <div class="salam-block reveal">
+          <p class="salam-ar" dir="rtl">السَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ</p>
+          <p class="salam-id">
+            Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami:
+          </p>
+        </div>
+
+        <div class="couple-cards">
+          <article class="person-card reveal">
+            <svg class="card-ornament" viewBox="0 0 80 20" fill="none" aria-hidden="true">
+              <line x1="0" y1="10" x2="28" y2="10" stroke="currentColor" stroke-width="0.9" opacity="0.55" />
+              <polygon points="40,2 43,7 48,10 43,13 40,18 37,13 32,10 37,7" stroke="currentColor" stroke-width="1" fill="none" />
+              <line x1="52" y1="10" x2="80" y2="10" stroke="currentColor" stroke-width="0.9" opacity="0.55" />
+            </svg>
+            <div class="person-badge" aria-hidden="true">H</div>
+            <p class="person-role">Mempelai Pria</p>
+            <h2 class="person-name">Husni Mubarok</h2>
+            <p class="person-ar" dir="rtl">حسني مبارك</p>
+            <p class="person-parents">
+              Putra dari Bapak Suri &amp;<br />
+              Ibu Juma'a
+            </p>
+          </article>
+
+          <div class="couple-connector reveal" aria-hidden="true">
+            <div class="connector-star">
+              <span>&amp;</span>
+            </div>
+          </div>
+
+          <article class="person-card reveal">
+            <svg class="card-ornament" viewBox="0 0 80 20" fill="none" aria-hidden="true">
+              <line x1="0" y1="10" x2="28" y2="10" stroke="currentColor" stroke-width="0.9" opacity="0.55" />
+              <polygon points="40,2 43,7 48,10 43,13 40,18 37,13 32,10 37,7" stroke="currentColor" stroke-width="1" fill="none" />
+              <line x1="52" y1="10" x2="80" y2="10" stroke="currentColor" stroke-width="0.9" opacity="0.55" />
+            </svg>
+            <div class="person-badge" aria-hidden="true">A</div>
+            <p class="person-role">Mempelai Wanita</p>
+            <h2 class="person-name">Aisyahturridho</h2>
+            <p class="person-ar" dir="rtl">عائشة الرضا</p>
+            <p class="person-parents">
+              Putri dari Bapak Mahlan &amp;<br />
+              Ibu Rosida
+            </p>
+          </article>
+        </div>
+
+        <blockquote class="ayah-card reveal">
+          <span class="ayah-mark" aria-hidden="true">۞</span>
+          <p class="ayah-text">
+            "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan-pasangan dari jenismu sendiri, supaya kamu cenderung dan merasa tenteram kepadanya, dan dijadikan-Nya di antaramu rasa kasih dan sayang."
+          </p>
+          <cite class="ayah-cite">QS. Ar-Rum : 21</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- SECTION 3: WAKTU & LOKASI ACARA -->
+    <section class="section section-event" id="acara">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">Rangkaian Acara</p>
+          <h2 class="section-title">Waktu &amp; Tempat</h2>
+          <p class="section-subtitle">Selasa, 26 Januari 2027 / 18 Sya'ban 1448 H</p>
+          <svg class="floral-divider" viewBox="0 0 220 28" fill="none" aria-hidden="true">
+            <line x1="8" y1="14" x2="78" y2="14" stroke="#A68452" stroke-width="0.9" opacity="0.5" />
+            <ellipse cx="90" cy="14" rx="8" ry="3.8" fill="#DCE3D6" stroke="#6B7F65" stroke-width="0.8" />
+            <circle cx="110" cy="14" r="6" fill="#FAF7F2" stroke="#A68452" stroke-width="1" />
+            <circle cx="110" cy="14" r="2.2" fill="#A68452" />
+            <ellipse cx="130" cy="14" rx="8" ry="3.8" fill="#DCE3D6" stroke="#6B7F65" stroke-width="0.8" />
+            <line x1="142" y1="14" x2="212" y2="14" stroke="#A68452" stroke-width="0.9" opacity="0.5" />
+          </svg>
+        </header>
+
+        <div class="countdown-grid reveal" id="countdownGrid" aria-label="Hitung mundur menuju acara">
+          <div class="countdown-item">
+            <span class="countdown-num" id="cdDays">00</span>
+            <span class="countdown-label">Hari</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-num" id="cdHours">00</span>
+            <span class="countdown-label">Jam</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-num" id="cdMinutes">00</span>
+            <span class="countdown-label">Menit</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-num" id="cdSeconds">00</span>
+            <span class="countdown-label">Detik</span>
+          </div>
+        </div>
+
+        <div class="event-grid">
+          <article class="event-card reveal">
+            <div class="event-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9" />
+                <polyline points="12 7 12 12 15 14" />
+              </svg>
+            </div>
+            <h3 class="event-name">Akad Nikah</h3>
+            <p class="event-time">16.00 WIB – Selesai</p>
+            <p class="event-place">Gedung Kencana Sari</p>
+          </article>
+
+          <article class="event-card reveal">
+            <div class="event-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+            </div>
+            <h3 class="event-name">Resepsi</h3>
+            <p class="event-time">17.00 WIB – 20.00 WIB</p>
+            <p class="event-place">Gedung Kencana Sari</p>
+          </article>
+        </div>
+
+        <div class="timeline-strip reveal" aria-label="Susunan Rangkaian Acara">
+          <div class="timeline-item">
+            <span class="timeline-time">15.00</span>
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <span class="timeline-label">Kedatangan Tamu</span>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-time">16.00</span>
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <span class="timeline-label">Akad Nikah</span>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-time">17.00</span>
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <span class="timeline-label">Resepsi</span>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-time">20.00</span>
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <span class="timeline-label">Penutupan</span>
+          </div>
+        </div>
+
+        <div class="calendar-actions reveal">
+          <a
+            href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Walimatul+Urs+-+Husni+%26+Aisyah&dates=20270126T150000/20270126T200000&ctz=Asia/Jakarta&location=Gedung+Kencana+Sari,+Jl.+Kertanegara+No.+21,+Kebayoran+Baru,+Jakarta+Selatan&details=Akad+Nikah+(16.00+WIB)+%26+Resepsi+(17.00+-+20.00+WIB).+Lokasi:+https://maps.app.goo.gl/jnGTzZCV8gS7YqBLA?g_st%3Daw"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-outline"
+            id="googleCalendarBtn"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+              <path d="M12 14v4M10 16h4" />
+            </svg>
+            <span>Simpan ke Google Calendar</span>
+          </a>
+        </div>
+
+        <div class="location-card reveal">
+          <div class="location-info">
+            <p class="eyebrow">Lokasi Acara</p>
+            <h3 class="location-name">Gedung Kencana Sari</h3>
+            <p class="location-address">Jl. Kertanegara No. 21, Kebayoran Baru, Jakarta Selatan</p>
+            <a
+              href="https://maps.app.goo.gl/jnGTzZCV8gS7YqBLA?g_st=aw"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-outline"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span>Buka Google Maps</span>
+            </a>
+          </div>
+
+          <div class="location-qr">
+            <img src="assets/qr.png" alt="QR Code Lokasi Gedung Kencana Sari" draggable="false" />
+            <span>Scan Lokasi</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: RSVP & DOA UCAPAN -->
+    <section class="section section-wishes" id="ucapan">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">Konfirmasi &amp; Doa</p>
+          <h2 class="section-title">RSVP &amp; Ucapan</h2>
+          <p class="section-subtitle">
+            Kehadiran dan doa restu Anda merupakan kebahagiaan terdalam bagi kami.
+          </p>
+        </header>
+
+        <div class="wishes-layout">
+          <form class="rsvp-card reveal" id="rsvpForm">
+            <div class="form-field">
+              <label for="rsvpName">Nama Lengkap</label>
+              <input type="text" id="rsvpName" name="name" placeholder="Nama Anda" required maxlength="80" />
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="rsvpStatus">Kehadiran</label>
+                <select id="rsvpStatus" name="status" required>
+                  <option value="Hadir">InsyaAllah Hadir</option>
+                  <option value="Berhalangan">Maaf, Berhalangan</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="rsvpGuests">Jumlah Tamu</label>
+                <select id="rsvpGuests" name="guests">
+                  <option value="1">1 Orang</option>
+                  <option value="2" selected>2 Orang</option>
+                  <option value="3">3+ Orang</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="rsvpMessage">Doa &amp; Ucapan</label>
+              <textarea id="rsvpMessage" name="message" rows="3" placeholder="Tuliskan doa terbaik untuk kedua mempelai..." required maxlength="280"></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary btn-submit">
+              <span>Kirim Konfirmasi &amp; Doa</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+            </button>
+          </form>
+
+          <div class="wishes-feed reveal" id="wishesFeed" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: TANDA KASIH & PENUTUP -->
+    <section class="section section-closing" id="penutup">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">Tanda Kasih</p>
+          <h2 class="section-title">Doa &amp; Kebahagiaan</h2>
+          <p class="section-subtitle">
+            "Doa restu Anda adalah karunia terindah bagi kami. Namun, bagi Bapak/Ibu/Saudara/i yang ingin memberikan tanda kasih sebagai bentuk berbagi kebahagiaan, dapat melalui:"
+          </p>
+        </header>
+
+        <div class="gift-grid">
+          <div class="gift-card gift-card-wide reveal">
+            <span class="gift-bank">Bank BSI</span>
+            <strong class="gift-number">7267317067</strong>
+            <button type="button" class="btn-copy" data-copy="7267317067">Salin Nomor</button>
+          </div>
+        </div>
+
+        <footer class="closing-footer reveal">
+          <p class="closing-note">
+            Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu kepada kedua mempelai.
+          </p>
+          <p class="salam-ar" dir="rtl">وَالسَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ</p>
+          <p class="closing-sign">Husni &amp; Aisyah</p>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="copyToast" role="status" aria-live="polite">Nomor berhasil disalin</div>
+
+  <audio id="bgMusic" src="assets/music.mp3" autoplay loop preload="auto"></audio>
+  <script src="script.js?v=11"></script>
+</body>
+</html>

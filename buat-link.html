@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buat Link Undangan — Husni &amp; Aisyah</title>
+  <link rel="icon" href="data:," />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css?v=9" />
+  <style>
+    .builder-section {
+      min-height: 100dvh;
+      padding: 40px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .builder-card {
+      width: 100%;
+      max-width: 640px;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--gold-soft);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      box-shadow: 0 20px 50px rgba(31, 58, 48, 0.08);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .builder-header {
+      text-align: center;
+    }
+    .builder-header h1 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 32px;
+      color: var(--emerald);
+      margin-top: 4px;
+    }
+    .builder-header p {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .result-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-height: 360px;
+      overflow-y: auto;
+    }
+    .result-item {
+      background: var(--bg);
+      border: 1px solid var(--gold-soft);
+      border-radius: 14px;
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .result-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .result-name {
+      font-weight: 600;
+      color: var(--emerald);
+      font-size: 14.5px;
+    }
+    .result-url {
+      font-size: 12px;
+      color: var(--muted);
+      word-break: break-all;
+    }
+    .result-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .result-actions a,
+    .result-actions button {
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--gold-soft);
+      background: #fff;
+      color: var(--emerald);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .result-actions a:hover,
+    .result-actions button:hover {
+      border-color: var(--gold);
+      background: var(--surface-soft);
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-pattern" aria-hidden="true"></div>
+
+  <main class="builder-section">
+    <section class="builder-card">
+      <header class="builder-header">
+        <p class="eyebrow">Generator Tamu Undangan</p>
+        <h1>Buat Link Undangan</h1>
+        <p>Masukkan satu atau beberapa nama tamu (pisahkan dengan baris baru) untuk membuat link personal.</p>
+      </header>
+
+      <div class="form-field">
+        <label for="baseUrlInput">URL Dasar Undangan</label>
+        <input type="url" id="baseUrlInput" />
+      </div>
+
+      <div class="form-field">
+        <label for="guestListInput">Daftar Nama Tamu</label>
+        <textarea id="guestListInput" rows="4" placeholder="Contoh:&#10;Bapak Ahmad &amp; Keluarga&#10;Ibu Siti Aminah&#10;Rizky Pratama"></textarea>
+      </div>
+
+      <button type="button" class="btn-primary btn-submit" id="generateBtn">
+        <span>Buat Link Undangan</span>
+      </button>
+
+      <div class="result-list" id="resultList"></div>
+    </section>
+  </main>
+
+  <div class="toast" id="copyToast" role="status" aria-live="polite">Link berhasil disalin</div>
+
+  <script>
+    (function () {
+      const baseUrlInput = document.getElementById('baseUrlInput');
+      const guestListInput = document.getElementById('guestListInput');
+      const generateBtn = document.getElementById('generateBtn');
+      const resultList = document.getElementById('resultList');
+      const copyToast = document.getElementById('copyToast');
+      let toastTimer = null;
+
+      const defaultBase = window.location.href.replace(/buat-link\.html.*$/i, 'index.html');
+      baseUrlInput.value = defaultBase;
+
+      function showToast(msg) {
+        copyToast.textContent = msg;
+        copyToast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => copyToast.classList.remove('show'), 2000);
+      }
+
+      function buildUrl(base, name) {
+        const url = new URL(base);
+        url.searchParams.set('to', name);
+        return url.toString();
+      }
+
+      function renderLinks() {
+        const base = baseUrlInput.value.trim() || defaultBase;
+        const names = guestListInput.value
+          .split(/\r?\n/)
+          .map((n) => n.trim())
+          .filter(Boolean);
+
+        resultList.textContent = '';
+        if (!names.length) return;
+
+        names.forEach((name) => {
+          const link = buildUrl(base, name);
+          const waText =
+            `Assalamu'alaikum Wr. Wb.\n\n` +
+            `Kepada Yth. ${name},\n` +
+            `Tanpa mengurangi rasa hormat, perkenankan kami mengundang Bapak/Ibu/Saudara/i untuk menghadiri acara pernikahan kami:\n\n` +
+            `Husni & Aisyah\n` +
+            `Selasa, 26 Januari 2027\n\n` +
+            `Buka undangan:\n${link}`;
+
+          const item = document.createElement('div');
+          item.className = 'result-item';
+
+          const top = document.createElement('div');
+          top.className = 'result-top';
+
+          const title = document.createElement('strong');
+          title.className = 'result-name';
+          title.textContent = name;
+          top.appendChild(title);
+
+          const urlEl = document.createElement('div');
+          urlEl.className = 'result-url';
+          urlEl.textContent = link;
+
+          const actions = document.createElement('div');
+          actions.className = 'result-actions';
+
+          const copyLinkBtn = document.createElement('button');
+          copyLinkBtn.type = 'button';
+          copyLinkBtn.textContent = 'Salin Link';
+          copyLinkBtn.addEventListener('click', () => {
+            navigator.clipboard?.writeText(link).catch(() => {});
+            showToast(`Link untuk ${name} disalin`);
+          });
+
+          const copyWaBtn = document.createElement('button');
+          copyWaBtn.type = 'button';
+          copyWaBtn.textContent = 'Salin Pesan WA';
+          copyWaBtn.addEventListener('click', () => {
+            navigator.clipboard?.writeText(waText).catch(() => {});
+            showToast(`Pesan WA untuk ${name} disalin`);
+          });
+
+          const openWaLink = document.createElement('a');
+          openWaLink.href = `https://wa.me/?text=${encodeURIComponent(waText)}`;
+          openWaLink.target = '_blank';
+          openWaLink.rel = 'noopener noreferrer';
+          openWaLink.textContent = 'Kirim WhatsApp';
+
+          const previewLink = document.createElement('a');
+          previewLink.href = link;
+          previewLink.target = '_blank';
+          previewLink.rel = 'noopener noreferrer';
+          previewLink.textContent = 'Buka';
+
+          actions.append(copyLinkBtn, copyWaBtn, openWaLink, previewLink);
+          item.append(top, urlEl, actions);
+          resultList.appendChild(item);
+        });
+      }
+
+      generateBtn.addEventListener('click', renderLinks);
+    })();
+  </script>
+</body>
+</html>
